@@ -1,1 +1,5 @@
-Cracking Leetcode Design Docs
+## Cracking Leetcode Design Docs
+
+- [API Routes](https://github.com/AZensky/Cracking-Leetcode/wiki/API-Routes)
+- [Feature List](https://github.com/AZensky/Cracking-Leetcode/wiki/Feature-List)
+- [User Stories](https://github.com/AZensky/Cracking-Leetcode/wiki/User-Stories)
