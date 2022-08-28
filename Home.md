@@ -1,1 +1,1 @@
-Welcome to the Cracking-Leetcode wiki!
+Cracking Leetcode Design Docs
