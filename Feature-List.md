@@ -31,7 +31,7 @@ Cracking Leetcode is a website for users to get a curated selection of data stru
 * Logged in users can add a problem to their favorites list.
 * Logged in users can delete problems off of their favorites list.
 
-## Bonus Features: 
+# Bonus Features: 
 
 ## 6. Search
 
