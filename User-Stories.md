@@ -111,3 +111,35 @@
 * As a logged in user, I want to be able to edit my vote by clicking the opposite vote button from my previous vote.
   * When I'm on the `/problems/:problemId` page:
     * I can submit a vote changing the previous vote I made. 
+
+## Favorites
+
+### Add to Favorites
+
+* As a logged in user, I want to be able to add a problem to my favorites list.
+  * When I'm on the `/` page:
+    * I can click an icon to add the problem to my favorites list.
+
+### Removing from Favorites
+
+* As a logged in user, I want to be able to delete a problem from my favorites list.
+  * When I'm on the `/users/:userId/favorites` page or the '/' page:
+    * I can remove a problem from my favorites list.
+
+### Viewing Favorites
+
+* As a logged in user, I want to be able view my favorites list.
+  * When I'm on the `/users/:userId/favorites` page:
+    * I can view a list of problems I have added to my favorites list.
+
+## Search
+
+* As a logged in _or_ logged out user, I want to be able to input text into a search bar, and have the search bar display problems that match my input.
+  * When I'm on the `/` page:
+    * I can input text into a search bar that displays related problems.
+
+## Dark Mode/Light Mode
+
+* As a logged in _or_ logged out user, I want to be able to change the theme of the website
+  * When I'm on the `/` page:
+    * I can toggle between dark mode and light mode.
