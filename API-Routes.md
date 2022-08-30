@@ -20,7 +20,6 @@ This web app uses the following API routes to dynamically update the page to cre
 
 * A user can get a problem's rating and post their own rating. A user can also update or delete their rating.
   
-  * `GET /api/problems/:problemId/ratings`
   * `POST /api/problems/:problemId/ratings`
   * `PUT /api/problems/:problemId/ratings`
   * `DELETE /api/problems/:problemId/ratings`
