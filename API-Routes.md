@@ -30,3 +30,10 @@ This web app uses the following API routes to dynamically update the page to cre
 
   * `GET /api/solutions/:solutionId/votes`
   * `POST /api/solutions/:solutionId/votes`
+
+## Solved Problems
+
+* A user can mark a problem as solved and uncheck a solved problem.
+
+  * `POST /api/users/:userId/problems-solved/:problemId`
+  * `DELETE /api/users/:userId/problems-solved/:problemId`
