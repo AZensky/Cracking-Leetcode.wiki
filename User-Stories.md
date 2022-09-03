@@ -112,25 +112,25 @@
   * When I'm on the `/problems/:problemId` page:
     * I can submit a vote changing the previous vote I made. 
 
-## Favorites
+## Solved Problems
 
-### Add to Favorites
+### Mark Problem as Solved
 
-* As a logged in user, I want to be able to add a problem to my favorites list.
+* As a logged in user, I want to be able to mark a problem as solved.
   * When I'm on the `/` page:
-    * I can click an icon to add the problem to my favorites list.
+    * I can click a white checkmark icon to mark the problem as solved, changing the icon to green.
 
-### Removing from Favorites
+### Removing from Solved
 
-* As a logged in user, I want to be able to delete a problem from my favorites list.
-  * When I'm on the `/users/:userId/favorites` page or the '/' page:
-    * I can remove a problem from my favorites list.
+* As a logged in user, I want to be able to uncheck a solved problem, removing it from my solved problems.
+  * When I'm on the `/` page:
+    * I can click a green checkmark icon to remove the problem from my solved problems, changing the icon to white.
 
-### Viewing Favorites
+### Viewing Solved Problems
 
-* As a logged in user, I want to be able view my favorites list.
-  * When I'm on the `/users/:userId/favorites` page:
-    * I can view a list of problems I have added to my favorites list.
+* As a logged in user, I want to be able view my progress.
+  * When I'm on the `/` page:
+    * I can view a progress bar that shows the total amount of problems I've completed out of the total amount of problems available.
 
 ## Search
 
