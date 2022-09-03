@@ -26,10 +26,10 @@ Cracking Leetcode is a website for users to get a curated selection of data stru
 * Logged in users can edit and delete their own ratings.
 * All users can view the average rating for a problem.
 
-## 5. Favorites
+## 5. Solved Problems
 
-* Logged in users can add a problem to their favorites list.
-* Logged in users can delete problems off of their favorites list.
+* Logged in users can mark a problem as solved, increasing their progress bar.
+* Logged in users can uncheck a solved problem, decreasing their progress bar.
 
 # Bonus Features: 
 
