@@ -112,6 +112,12 @@
   * When I'm on the `/problems/:problemId` page:
     * I can submit a vote changing the previous vote I made. 
 
+### Deleting Votes
+
+* As a logged in user, I want to be able to delete my vote by clicking the vote icon I clicked to either upvote/downvote.
+  * When I'm on the `/problems/:problemId` page:
+    * I can remove a vote I made. 
+
 ## Solved Problems
 
 ### Mark Problem as Solved
