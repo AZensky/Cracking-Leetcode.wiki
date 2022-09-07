@@ -17,7 +17,7 @@ Cracking Leetcode is a website for users to get a curated selection of data stru
 ## 3. Solution Votes
 
 * Logged in users can upvote or downvote a problem's solution.
-* Logged in users can edit their own vote for a problem's solution.
+* Logged in users can edit and delete their own vote for a problem's solution.
 * All users can see a solution's votes.
 
 ## 4. Problem Ratings
