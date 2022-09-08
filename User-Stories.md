@@ -5,6 +5,7 @@
 * As an unregistered and unauthorized user, I want to be able to sign up for the website via a sign-up form.
   * When I'm on the `/` page and click on the signup button, a modal should open:
     * I would like to be able to enter my username, and preferred password on a clearly laid out form.
+    * I would like to be a confirm password form to ensure that my password is what I expect it to be.
     * I would like the website to log me in upon successful completion of the sign-up form.
       * So that I can seamlessly access the site's functionality
   * When I enter invalid data on the sign-up form:
@@ -31,8 +32,7 @@
 
 * As a logged in user, I want to log out via an easy to find log out button on the navigation bar.
   * While on any page of the site:
-    * I can log out of my account and be redirected to a page displaying recent FauxTweets.
-      * So that I can easily log out to keep my information secure.
+    * I can log out of my account and be redirected to the '/' page.
 
 ## Solutions
 
