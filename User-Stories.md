@@ -140,9 +140,11 @@
 
 ## Search
 
-* As a logged in _or_ logged out user, I want to be able to input text into a search bar, and have the search bar display problems that match my input.
+* As a logged in _or_ logged out user, I want to be able to input text into a search bar, and have a dropdown menu display problems that match my input.
   * When I'm on the `/` page:
     * I can input text into a search bar that displays related problems.
+    * I can click on a problem from the dropdown menu (not press enter) to navigate to the problem details page.
+    * When text is inputted into the search bar that does not match any problem, a "no results found" element is displayed in the dropdown menu.
 
 ## Dark Mode/Light Mode
 
